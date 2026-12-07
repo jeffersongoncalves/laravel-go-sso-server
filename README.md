@@ -2,6 +2,10 @@
 
 # Laravel Go SSO Server
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-sso-server?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-sso-server/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-sso-server/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-sso-server/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-sso-server?style=flat-square)](LICENSE.md)
+
 SSO server (identity provider) for [Laravel for Go](https://go.laravel.com), the counterpart of [laravel-go-sso-client](https://github.com/jeffersongoncalves/laravel-go-sso-client):
 
 - OAuth2 authorization code flow with PKCE (S256 only, exact redirect URI match, single-use codes);

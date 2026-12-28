@@ -34,6 +34,10 @@ type User struct {
 	RememberToken *string `json:"-"`
 }
 
+func (u User) AuthIdentifier() string    { return strconv.FormatInt(u.ID, 10) }
+func (u User) AuthPassword() string      { return u.Password }
+func (u User) AuthRememberToken() string { return "" }
+
 func claims(ctx context.Context, userID string, _ *ssoserver.Client) (ssoserver.Claims, error) {
 	user, err := model.Query[User]().Find(ctx, userID)
 	if db.IsNotFound(err) {
